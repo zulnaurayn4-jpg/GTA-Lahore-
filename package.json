@@ -1,0 +1,28 @@
+{
+  "name": "lahore-drive",
+  "productName": "Lahore Drive",
+  "version": "1.0.0",
+  "description": "Lahore Drive game",
+  "author": "Lahore Drive",
+  "main": "main.js",
+  "scripts": {
+    "prepare-game": "node prepare.js",
+    "start": "node prepare.js && electron .",
+    "pc": "node prepare.js && electron-builder --win portable --publish never"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.2.0",
+    "@capacitor/core": "6.2.0",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.2.0",
+    "electron": "31.7.7",
+    "electron-builder": "24.13.3"
+  },
+  "build": {
+    "appId": "com.lahoredrive.game",
+    "productName": "Lahore Drive",
+    "files": ["main.js", "www/**"]
+  }
+}
